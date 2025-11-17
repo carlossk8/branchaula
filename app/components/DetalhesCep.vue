@@ -1,23 +1,23 @@
 <template>
-  <div v-if="cep === null || cep === ''" class="p-4 border rounded shadow">
+  <div v-if="cep === null || cep === ''" class="p-4 border border-coca-gray-medium rounded shadow bg-coca-white">
     <p class="text-gray-500">Digite o CEP acima.</p>
   </div>
-  <div v-else-if="cepData" class="p-4 border rounded shadow">
-    <h2 class="text-lg font-bold mb-2">Detalhes do CEP</h2>
+  <div v-else-if="cepData" class="p-4 border border-coca-red rounded shadow bg-coca-white">
+    <h2 class="text-lg font-bold mb-2 text-coca-red">Detalhes do CEP</h2>
     <ul>
-      <li><strong>CEP:</strong> {{ cepData.cep }}</li>
-      <li><strong>Logradouro:</strong> {{ cepData.logradouro }}</li>
-      <li><strong>Complemento:</strong> {{ cepData.complemento || 'N/A' }}</li>
-      <li><strong>Bairro:</strong> {{ cepData.bairro }}</li>
-      <li><strong>Localidade:</strong> {{ cepData.localidade }}</li>
-      <li><strong>UF:</strong> {{ cepData.uf }}</li>
-      <li><strong>IBGE:</strong> {{ cepData.ibge || 'N/A' }}</li>
-      <li><strong>GIA:</strong> {{ cepData.gia || 'N/A' }}</li>
-      <li><strong>DDD:</strong> {{ cepData.ddd || 'N/A' }}</li>
-      <li><strong>SIAFI:</strong> {{ cepData.siafi || 'N/A' }}</li>
+      <li><strong class="text-coca-red">CEP:</strong> {{ cepData.cep }}</li>
+      <li><strong class="text-coca-red">Logradouro:</strong> {{ cepData.logradouro }}</li>
+      <li><strong class="text-coca-red">Complemento:</strong> {{ cepData.complemento || 'N/A' }}</li>
+      <li><strong class="text-coca-red">Bairro:</strong> {{ cepData.bairro }}</li>
+      <li><strong class="text-coca-red">Localidade:</strong> {{ cepData.localidade }}</li>
+      <li><strong class="text-coca-red">UF:</strong> {{ cepData.uf }}</li>
+      <li><strong class="text-coca-red">IBGE:</strong> {{ cepData.ibge || 'N/A' }}</li>
+      <li><strong class="text-coca-red">GIA:</strong> {{ cepData.gia || 'N/A' }}</li>
+      <li><strong class="text-coca-red">DDD:</strong> {{ cepData.ddd || 'N/A' }}</li>
+      <li><strong class="text-coca-red">SIAFI:</strong> {{ cepData.siafi || 'N/A' }}</li>
     </ul>
   </div>
-  <div v-else class="p-4 border rounded shadow">
+  <div v-else class="p-4 border border-coca-gray-medium rounded shadow bg-coca-white">
     <p class="text-gray-500">Nenhum detalhe disponível para o CEP.</p>
   </div>
 </template>

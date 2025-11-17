@@ -6,7 +6,7 @@
 		</div>
 
 		<div v-if="loading" class="text-gray-500 mt-4 text-center">Buscando informações...</div>
-		<div v-if="error" class="text-red-500 mt-4 text-center">Erro: {{ error }}</div>
+		<div v-if="error" class="text-coca-red mt-4 text-center font-semibold">Erro: {{ error }}</div>
 
 		<div class="max-w-md mx-auto">
 			<DetalhesCep :cep="showDetails ? inputValue : null" :cep-data="cepData" />
