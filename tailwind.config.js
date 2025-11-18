@@ -5,8 +5,8 @@ export default {
     extend: {
       colors: {
         'coca': {
-          red: '#F40009',
-          'red-dark': '#C40005',
+          red: '#45009d',
+          'red-dark': '#2d0066',
           white: '#FFFFFF',
           'gray-light': '#F5F5F5',
           'gray-medium': '#E0E0E0',
